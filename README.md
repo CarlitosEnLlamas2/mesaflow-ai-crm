@@ -17,7 +17,7 @@ Este paquete ya incluye OpenNext y Wrangler. En Cloudflare Builds usa:
 - Comando de despliegue: `npm run deploy`
 - Versión de Node.js: `22`
 
-También puedes publicar desde una terminal autenticada con:
+También puedes publicar desde una terminal autenticada con: aja
 
 ```bash
 npm install
