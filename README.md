@@ -23,3 +23,5 @@ También puedes publicar desde una terminal autenticada con:
 npm install
 npm run deploy
 ```
+Executing user deploy command: npm run deploy
+
