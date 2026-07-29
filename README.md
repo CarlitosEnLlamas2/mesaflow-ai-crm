@@ -4,6 +4,8 @@ CRM para restaurantes con panel de reservas, pedidos, atención por llamadas y W
 
 ## Desarrollo local
 
+PRUEBAAAAA
+
 ```bash
 npm install
 npm run dev
